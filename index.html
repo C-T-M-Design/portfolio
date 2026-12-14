@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Czy, video editor and graphic designer</title>
+<meta name="description" content="Reels, ads, brand graphics and studio portraits by Czy. Work for Cali Dining, Peak Shine Car Wash, Yokly, Toyota Tarlac City and more.">
+<meta property="og:title" content="Czy, video editor and graphic designer">
+<meta property="og:description" content="Reels, ads, brand graphics and studio portraits.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8'/><path d='M12 9l11 7-11 7z' fill='white'/></svg>">
+<link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <a class="title-4" href="#top">Czy</a>
+  <a class="title-4" href="#video">Video</a>
+  <a class="title-4" href="#design">Design</a>
+  <a class="title-4" href="#portraits">Portraits</a>
+  <a class="title-4" href="#contact">Contact</a>
+</nav>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-copy">
+      <h1 class="heading-1">Reels, ads and graphics for chefs, car washes and cabin rentals</h1>
+      <div class="hero-side">
+        <p class="body-3">I'm Czy, a video editor and graphic designer. I cut the footage, design the posts around it and take the portraits too.</p>
+        <a class="btn button-md" href="mailto:czyatienza.inc@gmail.com">Email me about a project</a>
+        <p class="caption-2 quiet">“Czy, you're doing a great job.”<br>Chef Tony Cardenas, Cali Dining</p>
+      </div>
+    </div>
+    <div class="strip" id="strip"><div class="playhead" id="playhead"></div></div>
+    <div class="wrap strip-bar">
+      <p class="caption-2 quiet" id="now"></p>
+      <button class="btn ghost button-sm" id="pause" type="button">Pause</button>
+    </div>
+  </section>
+
+  <section class="band" id="video">
+    <div class="wrap">
+      <h2 class="heading-2">Video</h2>
+      <div class="filters" id="filters" role="group" aria-label="Kind of video"></div>
+      <ul class="gallery" id="videos"></ul>
+    </div>
+  </section>
+
+  <section class="band tagline">
+    <div class="wrap"><p class="heading-2" id="tagline">You already have the footage. I find the cut that keeps people watching, then design everything around it to match.</p></div>
+  </section>
+
+  <section class="band paper" id="design">
+    <div class="wrap">
+      <h2 class="heading-2">Design</h2>
+      <p class="body-3 lead">Open a brand to see everything I made for it.</p>
+      <ul class="gallery" id="designs"></ul>
+    </div>
+  </section>
+
+  <section class="band studio" id="portraits">
+    <div class="wrap">
+      <h2 class="heading-2">Portraits</h2>
+      <p class="body-3 lead">Birthdays, families and milestones, shot in the studio.</p>
+      <ul class="gallery" id="photos"></ul>
+    </div>
+  </section>
+
+  <section class="band" id="feedback">
+    <div class="wrap">
+      <h2 class="heading-2">What clients say</h2>
+      <div class="quotes">
+        <figure>
+          <blockquote class="heading-5">“Czy, you're doing a great job. Yeah, I really, I love the service. I'm having a great time … I didn't realize how much I wasn't doing until, you know, I started working with you, guys.”</blockquote>
+          <figcaption class="caption-2 quiet">Chef Tony Cardenas, Cali Dining</figcaption>
+        </figure>
+        <div class="quotes-side">
+          <figure>
+            <blockquote class="title-2">“I appreciate the work that you do for me and that you do a great job!”</blockquote>
+            <figcaption class="caption-2 quiet">Grace, Steal and Deals by Grace</figcaption>
+          </figure>
+          <figure>
+            <blockquote class="title-2">“That's so much better!! Love it!”</blockquote>
+            <figcaption class="caption-2 quiet">Grace, on her e book design</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <h2 class="heading-1">Tell me what you're making</h2>
+      <p class="body-3 lead">Send the footage, the idea or just the deadline, and I'll reply by email.</p>
+      <a class="btn button-md" href="mailto:czyatienza.inc@gmail.com">Email me about a project</a>
+      <p class="body-3 quiet address">czyatienza.inc@gmail.com</p>
+    </div>
+  </section>
+</main>
+
+<dialog id="viewer" aria-labelledby="v-title">
+  <div class="v-stage" id="v-stage"></div>
+  <div class="v-bar">
+    <p class="title-4"><span id="v-title"></span> <span class="quiet" id="v-count"></span></p>
+    <div>
+      <button class="btn ghost button-sm" id="v-prev" type="button">Previous</button>
+      <button class="btn ghost button-sm" id="v-next" type="button">Next</button>
+      <button class="btn button-sm" id="v-close" type="button">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<noscript><p class="wrap">This page needs JavaScript to show the work. You can also <a href="https://drive.google.com/drive/folders/1ECFZJOdpMBd1ERHctTebCxjsPLiHDiTW">browse it on Google Drive</a>.</p></noscript>
+<script src="work.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
